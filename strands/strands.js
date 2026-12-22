@@ -10,7 +10,7 @@ const invalid_strands = {
 const example_theme = "_maschine";
 
 // first word is the spangram
-const example_strands = {
+const alessias_bday = {
     "VOICENOTE": [[0,3],[1,2,],[1,3],[2,2],[2,3],[3,2],[4,2],[5,1],[5,0]],
     "FRESS": [[0,2],[0,1],[0,0],[1,0],[1,1]],
     "KICHER": [[4,0],[4,1],[3,0],[3,1],[2,0],[2,1]],
@@ -43,7 +43,7 @@ window.onload = function () {
 };
 
 function initialize() {
-    strands = example_strands;
+    strands = alessias_bday;
     num_words = Object.keys(strands).length;
     words_found = 0;
 

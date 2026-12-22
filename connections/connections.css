@@ -37,8 +37,42 @@ hr {
     align-items: center;
 }
 
+.button {
+    width: 180px;
+    height: 60px;
+    margin: 0;
+    border-radius: 50%;
+    background-color: beige;
+
+    /* Text */
+    color: black;
+    font-size: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 .selected {
     background-color: rgb(112, 117, 121);
     color: beige;
 }
 
+.green {
+    background-color: rgb(160, 195, 90);
+    color: black;
+}
+
+.yellow {
+    background-color: rgb(249, 223, 109);
+    color: black;
+}
+
+.blue {
+    background-color: rgb(176, 196, 239);
+    color: black;
+}
+
+.purple {
+    background-color: rgb(186, 129, 197);
+    color: black;
+}
